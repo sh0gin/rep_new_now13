@@ -1,0 +1,12 @@
+.img-style img {
+    border-radius: 30px;
+    width: 300px;
+    height: 300px;
+    opacity: 0.5;
+    transition: .7s;
+}
+
+.img-style img:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
